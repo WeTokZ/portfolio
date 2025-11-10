@@ -1,0 +1,10 @@
+<svg width="60" height="60" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <linearGradient id="gradCode" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFDB6E" />
+      <stop offset="100%" stop-color="#FFBC5E" />
+    </linearGradient>
+  </defs>
+  <polyline points="160 368 32 256 160 144" stroke="url(#gradCode)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="352 368 480 256 352 144" stroke="url(#gradCode)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

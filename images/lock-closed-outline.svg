@@ -1,0 +1,10 @@
+<svg width="60" height="60" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <linearGradient id="gradLock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFDB6E" />
+      <stop offset="100%" stop-color="#FFBC5E" />
+    </linearGradient>
+  </defs>
+  <path d="M336 208v-52c0-51.87-37.2-92-80-92s-80 40.13-80 92v52" stroke="url(#gradLock)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="96" y="208" width="320" height="272" rx="48" ry="48" stroke="url(#gradLock)" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

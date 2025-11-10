@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTS SIO - Mathis DORIAC</title>
+
+ 
+    <link
+      rel="shortcut icon"
+      href="/images/logo.ico"
+      type="image/x-icon"
+    />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+    <!--
+    - custom css link
+  -->
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <!--
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--
+    - #MAIN
+  -->
+
+    <main>
+      <!--
+      - #SIDEBAR
+    -->
+
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img
+              src="/images/moi.jpg"
+              alt="Mathis DORIAC"
+              width="80"
+            />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Mathis DORIAC">Mathis DORIAC</h1>
+
+            <p class="title">Alternant Performance et Digital</p>
+            
+          </div>
+
+          <button class="info_more-btn" data-sidebar-btn>
+            <span>Voir Contacts</span>
+
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:mathisdoriac18@gmail.com" class="contact-link"
+                  >mathisdoriac18@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Téléphone</p>
+
+                <a href="tel:0651646791" class="contact-link">06 51 64 67 91</a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Anniversaire</p>
+
+                <time datetime="1982-06-23">18 Novembre 2004</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Localisation</p>
+
+                <address>Nancy, France</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a href="https://www.linkedin.com/in/mathisdoriac/" class="social-link" target="_blank">
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!--
+      - #main-content
+    -->
+
+      <div class="main-content">
+        <!--
+        - #NAVBAR
+      -->
+
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+                <a href="index.html?page=formation" class="navbar-link active">Retour</a>
+            </li>                                              
+          </ul>
+        </nav>
+
+        <!--
+        - #ACCUEIL
+      -->
+
+      <article class="about active" data-page="retour">
+        <header>
+          <h2 class="h2 article-title">Gestion d'un Parc Automobile</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="information-circle-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Contexte</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                💡 Pourquoi ce projet ?
+              </h4>
+
+              <p class="timeline-text">
+                Ce projet a été réalisé dans le cadre de mon BTS SIO, 
+                afin de développer mes compétences en développement web, 
+                gestion de bases de données et sécurité informatique.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                🎯 Objectifs principaux :
+              </h4>
+
+              <p class="timeline-text">
+                • 📋 Gérer une flotte de véhicules (ajout, modification, suppression).<br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/parcauto1.png'); return false;">
+                      <img src="/images/parcauto1.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+                • 🔧 Suivre les entretiens (historique des réparations, coûts, planification).<br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/parcauto2.png'); return false;">
+                      <img src="/images/parcauto2.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+                • 📊 Visualiser les statistiques via un tableau de bord dynamique.<br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/parcauto3.png'); return false;">
+                      <img src="/images/parcauto3.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+                • 📅 Intégrer un calendrier interactif pour afficher les entretiens.<br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/parcauto4.png'); return false;">
+                      <img src="/images/parcauto4.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+                • 🔒 Sécuriser l’application avec une gestion des rôles (admin/utilisateur).
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/parcauto5.png'); return false;">
+                      <img src="/images/parcauto5.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+              </p>
+            </li>
+          </ol>
+        </section>
+    
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="settings-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Fonctionnalités Clés</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                🚗 Gestion des Véhicules
+              </h4>
+
+              <p class="timeline-text">
+                ✔ Ajout, modification et suppression des véhicules.<br>
+                ✔ Filtres et recherche avancée (par marque, modèle, état).<br>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                🔧 Suivi des Entretiens
+              </h4>
+
+              <p class="timeline-text">
+                ✔ Affichage de l’historique des réparations d’un véhicule.<br>
+                ✔ Ajout de nouveaux entretiens avec coûts associés.<br>
+                ✔ Génération d’un rapport PDF pour chaque historique.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                📊 Tableau de Bord Dynamique
+              </h4>
+
+              <p class="timeline-text">
+                ✔ Affichage des statistiques sur la flotte automobile.<br>
+                ✔ Graphiques interactifs avec Chart.js (répartition des véhicules, entretiens par mois).<br>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                📅 Calendrier Dynamique
+              </h4>
+
+              <p class="timeline-text">
+                ✔ Intégration de FullCalendar.js pour voir les dates des entretiens.<br>
+                ✔ Chargement des événements directement depuis la base de données.<br>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                🔒 Sécurité et Gestion des Rôles
+              </h4>
+
+              <p class="timeline-text">
+                ✔ Connexion avec gestion des rôles (Admin / Utilisateur).<br>
+                ✔ Seuls les admins peuvent modifier/supprimer des véhicules et des entretiens.<br>
+                ✔ Sécurisation des formulaires contre les attaques CSRF et injections SQL.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="hardware-chip-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Technologies Utilisées</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+          
+              </h4>
+
+              <p class="timeline-text">
+                <table class="table tech-table-parcauto">
+                  <thead>
+                      <tr>
+                          <th class="thead-centered-parcauto">Technologie</th>
+                          <th class="thead-centered-parcauto">Utilisation</th>
+                      </tr>
+                  </thead>
+                  <tbody>
+                      <tr>
+                          <td><i class="icon-parcauto bi bi-code"></i> PHP (POO)</td>
+                          <td>Développement Backend</td>
+                      </tr>
+                      <tr>
+                          <td><i class="icon-parcauto bi bi-database"></i> MySQL</td>
+                          <td>Stockage des données</td>
+                      </tr>
+                      <tr>
+                          <td><i class="icon-parcauto bi bi-brush"></i> Bootstrap 5</td>
+                          <td>Interface moderne et responsive</td>
+                      </tr>
+                      <tr>
+                          <td><i class="icon-parcauto bi bi-graph-up"></i> Chart.js</td>
+                          <td>Affichage des statistiques</td>
+                      </tr>
+                      <tr>
+                          <td><i class="icon-parcauto bi bi-calendar-check"></i> FullCalendar.js</td>
+                          <td>Calendrier interactif</td>
+                      </tr>
+                      <tr>
+                          <td><i class="icon-parcauto bi bi-file-earmark-pdf"></i> TCPDF</td>
+                          <td>Génération de PDF</td>
+                      </tr>
+                      <tr>
+                          <td><i class="icon-parcauto bi bi-shield-lock"></i> Sécurité (CSRF, SQL Injection)</td>
+                          <td>Protection et gestion des rôles</td>
+                      </tr>
+                  </tbody>
+              </table>
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="link-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Lien Du Projet</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                📂 Code Source
+              </h4>
+
+    <!--
+    - custom js link
+  -->
+    <script src="/js/script.js"></script>
+
+    <!--
+    - ionicon link
+  -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  </body>
+</html>

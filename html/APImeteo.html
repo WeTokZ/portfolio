@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTS SIO - Mathis DORIAC</title>
+
+ 
+    <link
+      rel="shortcut icon"
+      href="/images/logo.ico"
+      type="image/x-icon"
+    />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+    <!--
+    - custom css link
+  -->
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <!--
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--
+    - #MAIN
+  -->
+
+    <main>
+      <!--
+      - #SIDEBAR
+    -->
+
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img
+              src="/images/moi.jpg"
+              alt="Mathis DORIAC"
+              width="80"
+            />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Mathis DORIAC">Mathis DORIAC</h1>
+
+            <p class="title">Alternant Performance et Digital</p>
+            
+          </div>
+
+          <button class="info_more-btn" data-sidebar-btn>
+            <span>Voir Contacts</span>
+
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:mathisdoriac18@gmail.com" class="contact-link"
+                  >mathisdoriac18@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Téléphone</p>
+
+                <a href="tel:0651646791" class="contact-link">06 51 64 67 91</a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Anniversaire</p>
+
+                <time datetime="1982-06-23">18 Novembre 2004</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Localisation</p>
+
+                <address>Nancy, France</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a href="https://www.linkedin.com/in/mathisdoriac/" class="social-link" target="_blank">
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!--
+      - #main-content
+    -->
+
+      <div class="main-content">
+        <!--
+        - #NAVBAR
+      -->
+
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+                <a href="index.html?page=formation" class="navbar-link active">Retour</a>
+            </li>                                              
+          </ul>
+        </nav>
+
+        <!--
+        - #ACCUEIL
+      -->
+
+      <article class="about active" data-page="retour">
+        <header>
+          <h2 class="h2 article-title">Météo App - API</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="information-circle-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Contexte</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                🎯 1. Contexte du projet
+              </h4>
+
+              <p class="timeline-text">
+                Dans le cadre de mon apprentissage en développement web et dans l'objectif de manipuler 
+                à la fois des API externes et des bases de données, j'ai conçu et développé une application web météo. 
+                Ce projet m'a permis de travailler à la fois sur l'interaction avec des API externes (Météo Concept et API Gouv), 
+                la gestion d'une base de données MySQL, et la création d'interfaces utilisateur élégantes et responsives.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                💻 2. Objectifs du projet
+              </h4>
+
+              <p class="timeline-text">
+                • Permettre à un utilisateur de rechercher la météo par commune via une API.<br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/meteoapi.png'); return false;">
+                      <img src="/images/meteoapi.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+                • Afficher les prévisions météorologiques de plusieurs jours de manière claire et visuelle.<br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/meteoapi1.png'); return false;">
+                      <img src="/images/meteoapi1.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+                • Stocker automatiquement la météo du jour dans une base de données pour consultation ultérieure.<br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/meteoapi2.png'); return false;">
+                      <img src="/images/meteoapi2.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+                • Offrir une fonction d'historique où l'utilisateur peut rechercher les anciennes données météo enregistrées par date et par commune.<br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/meteoapi3.png'); return false;">
+                      <img src="/images/meteoapi3.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+                <div class="image-zoom-container-parcauto-image">
+                  <a href="#" onclick="openImagePopup('/images/meteoapi4.png'); return false;">
+                      <img src="/images/meteoapi4.png" alt="Illustration" class="image-zoom-parcauto-image">
+                  </a>
+                </div>
+                <br>
+              
+              <!-- Popup d'affichage en grand -->
+                <div id="imagePopup-parcauto-image" class="popup-parcauto-image" onclick="closeImagePopup()">
+                  <span class="close-parcauto-image">&times;</span>
+                  <img class="popup-content-parcauto-image" id="popupImg-parcauto-image">
+                </div>
+              </p>
+            </li>
+          </ol>
+        </section>
+    
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="settings-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Fonctionnalités</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                🧩 3. Fonctionnalités développées
+              </h4>
+
+              <p class="timeline-text">
+                ✔ Recherche de communes via l'API Gouv avec affichage des résultats dans un tableau dynamique.<br>
+                ✔ Affichage des prévisions météo détaillées grâce à l'API Météo Concept avec des icônes visuelles représentatives et des informations par jour.<br>
+                ✔ Enregistrement automatique dans une base de données MySQL de la météo du jour lors de la consultation.<br>
+                ✔ Consultation de l’historique météo via un moteur de recherche interne permettant de filtrer par date et commune avec autocomplétion.<br>
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="hardware-chip-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Techniques</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                🎨 4. Choix techniques
+              </h4>
+
+              <p class="timeline-text">
+                ✔ Backend : PHP (interaction avec API, gestion des données, requêtes PDO sécurisées).<br>
+                ✔ Base de données : MySQL sous phpMyAdmin (environnement WAMP).<br>
+                ✔ API utilisées :<br>
+                  --> API Géo pour la recherche de communes.<br>
+                  --> API Météo Concept pour les prévisions météorologiques.<br>
+                ✔ Frontend : HTML, CSS (avec une charte graphique violet/bleu et touches dorées inspirée des interfaces premium et modernes).<br>
+                ✔ Icones météo : affichage dynamique des conditions à partir des images associées aux conditions météo.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="pulse-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Difficultés rencontrées</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                📈 5. Difficultés
+              </h4>
+
+              <p class="timeline-text">
+                • Gérer l'interprétation des codes météorologiques renvoyés par l'API.<br>
+                • Mettre en place la persistance des données dans la base de données sans doublons.<br>
+                • Ajuster l'interface utilisateur pour que le design soit à la fois épuré, élégant et responsive.<br>
+                • Assurer la cohérence entre les recherches dynamiques et la consultation d'historiques via la base de données.<br>
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="checkmark-done-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Résultat final</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                🌟 6. Résultat
+              </h4>
+
+              <p class="timeline-text">
+                • Ce projet m’a permis de maîtriser :<br>
+                <br>
+                  --> La création de flux API -> affichage dynamique -> stockage en base.<br>
+                  --> La logique conditionnelle pour insérer uniquement la météo du jour.<br>
+                  --> La réalisation d’un moteur de recherche avancé avec autocomplétion depuis une base de données.<br>
+                  --> La création d’une interface moderne et professionnelle adaptée à une expérience utilisateur fluide.<br>
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="link-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Lien Du Projet</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                📂 Code Source
+              </h4>
+
+    <!--
+    - custom js link
+  -->
+    <script src="/js/script.js"></script>
+
+    <!--
+    - ionicon link
+  -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  </body>
+</html>

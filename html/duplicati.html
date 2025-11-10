@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTS SIO - Mathis DORIAC</title>
+
+ 
+    <link
+      rel="shortcut icon"
+      href="/images/logo.ico"
+      type="image/x-icon"
+    />
+
+    <!--
+    - custom css link
+  -->
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <!--
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--
+    - #MAIN
+  -->
+
+    <main>
+      <!--
+      - #SIDEBAR
+    -->
+
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img
+              src="/images/moi.jpg"
+              alt="Mathis DORIAC"
+              width="80"
+            />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Mathis DORIAC">Mathis DORIAC</h1>
+
+            <p class="title">Alternant Performance et Digital</p>
+            
+          </div>
+
+          <button class="info_more-btn" data-sidebar-btn>
+            <span>Voir Contacts</span>
+
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:mathisdoriac18@gmail.com" class="contact-link"
+                  >mathisdoriac18@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Téléphone</p>
+
+                <a href="tel:0651646791" class="contact-link">06 51 64 67 91</a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Anniversaire</p>
+
+                <time datetime="1982-06-23">18 Novembre 2004</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Localisation</p>
+
+                <address>Nancy, France</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a href="https://www.linkedin.com/in/mathisdoriac/" class="social-link" target="_blank">
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!--
+      - #main-content
+    -->
+
+      <div class="main-content">
+        <!--
+        - #NAVBAR
+      -->
+
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+                <a href="index.html?page=formation" class="navbar-link active">Retour</a>
+            </li>                                              
+          </ul>
+        </nav>
+
+        <!--
+        - #ACCUEIL
+      -->
+
+      <article class="about active" data-page="retour">
+        <header>
+          <h2 class="h2 article-title">Duplicati</h2>
+        </header>
+      
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="information-circle-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Présentation</h3>
+          </div>
+      
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">➡️ Qu'est-ce que Duplicati ?</h4>
+              <p class="timeline-text">
+                Duplicati est un logiciel open-source de sauvegarde automatique et sécurisée. 
+                Il permet de chiffrer, compresser et envoyer vos fichiers vers divers supports :
+                 disques locaux, FTP, SFTP ou des services cloud comme Google Drive, Dropbox, OneDrive, Amazon S3, etc.
+              </p>
+              <img src="/images/duplicati dashboard.avif" alt="Interface de Duplicati" class="timeline-image">
+            </li>
+          </ol>
+        </section>
+      
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="settings-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Fonctionnalités clés</h3>
+          </div>
+      
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">✅ Sauvegarde automatique et planifiée</h4>
+              <p class="timeline-text">
+                • Création de tâches récurrentes personnalisées.<br>
+                • Possibilité d'exclure certains dossiers ou types de fichiers.<br>
+              </p>
+              <img src="/images/duplicati-schedule.jpg" alt="Planification des sauvegardes" class="timeline-image">
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">🔐 Chiffrement et compression</h4>
+              <p class="timeline-text">
+                • Utilise l'AES-256 pour la confidentialité des données.<br>
+                • Compression ZIP pour économiser de l'espace de stockage.<br>
+              </p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">🌐 Interface web intuitive</h4>
+              <p class="timeline-text">
+                • Accessible depuis un navigateur local.<br>
+                • Tableau de bord clair avec état des sauvegardes et historiques.<br>
+              </p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">☁️ Large compatibilité de destinations</h4>
+              <p class="timeline-text">
+                • Sauvegarde vers plus de 20 services cloud, serveurs distants et supports locaux.<br>
+              </p>
+            </li>
+          </ol>
+        </section>
+      
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="information-circle-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Conclusion</h3>
+          </div>
+      
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">➡️ Conclusion</h4>
+              <p class="timeline-text">
+                Duplicati est un outil puissant et fiable pour toutes vos sauvegardes automatisées.
+                 Que vous soyez particulier ou professionnel, sa simplicité d'utilisation, 
+                 sa sécurité et sa compatibilité en font une solution de choix pour protéger vos données essentielles.
+              </p>
+            </li>
+          </ol>
+        </section>
+      </article>
+      
+
+    <!--
+    - custom js link
+  -->
+    <script src="/js/script.js"></script>
+
+    <!--
+    - ionicon link
+  -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  </body>
+</html>

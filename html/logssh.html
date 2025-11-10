@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTS SIO - Mathis DORIAC</title>
+
+ 
+    <link
+      rel="shortcut icon"
+      href="/images/logo.ico"
+      type="image/x-icon"
+    />
+
+    <!--
+    - custom css link
+  -->
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <!--
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--
+    - #MAIN
+  -->
+
+    <main>
+      <!--
+      - #SIDEBAR
+    -->
+
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img
+              src="/images/moi.jpg"
+              alt="Mathis DORIAC"
+              width="80"
+            />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Mathis DORIAC">Mathis DORIAC</h1>
+
+            <p class="title">Alternant Performance et Digital</p>
+            
+          </div>
+
+          <button class="info_more-btn" data-sidebar-btn>
+            <span>Voir Contacts</span>
+
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:mathisdoriac18@gmail.com" class="contact-link"
+                  >mathisdoriac18@gmail.com</a
+                >
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Téléphone</p>
+
+                <a href="tel:0651646791" class="contact-link">06 51 64 67 91</a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Anniversaire</p>
+
+                <time datetime="1982-06-23">18 Novembre 2004</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Localisation</p>
+
+                <address>Nancy, France</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a href="https://www.linkedin.com/in/mathisdoriac/" class="social-link" target="_blank">
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!--
+      - #main-content
+    -->
+
+      <div class="main-content">
+        <!--
+        - #NAVBAR
+      -->
+
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+                <a href="index.html?page=formation" class="navbar-link active">Retour</a>
+            </li>                                              
+          </ul>
+        </nav>
+
+        <!--
+        - #ACCUEIL
+      -->
+
+        <article class="about active" data-page="retour">
+          <header>
+            <h2 class="h2 article-title">Cybersécurité - Log SSH</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="information-circle-outline"></ion-icon>
+              </div>
+  
+              <h3 class="h3">Contexte</h3>
+            </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">
+                ➡️ Contexte
+              </h4>
+
+              <p class="timeline-text">
+                Dans le cadre de mon BTS SIO, j’ai souhaité allier mes compétences en cybersécurité et développement web.<br>
+                L’objectif de ce projet est de créer un outil permettant de :<br>
+                <br>
+                &nbsp;&nbsp;&nbsp;&nbsp; --> Collecter automatiquement les tentatives de connexion SSH à un serveur.<br>
+                &nbsp;&nbsp;&nbsp;&nbsp; --> Les stocker dans une base de données.<br>
+                &nbsp;&nbsp;&nbsp;&nbsp; --> Les afficher sur une interface web moderne et ergonomique.<br>
+                <br>
+                Ce projet m’a permis de me confronter à des problématiques réelles d’administration système, de traitement de données et de visualisation.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="settings-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Fonctionnalités clés</h3>
+          </div>
+
+        <ol class="timeline-list">
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">
+              ✅ Collecte automatique des logs SSH
+            </h4>
+
+            <p class="timeline-text">
+              • Lecture des logs depuis <b>/var/log/auth.log</b>.<br>
+              • Filtrage intelligent via des expressions régulières pour extraire les événements pertinents.<br>
+              • Enregistrement dans une base SQLite pour conserver un historique consultable.<br>
+            </p>
+          </li>
+
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">
+              ✅ Stockage dans une base de données structurée
+            </h4>
+
+            <p class="timeline-text">
+              • Base SQLite nommée <b>ssh_logs.db</b>.<br>
+              • Stockage des informations :<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; --> Horodatage<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; --> Statut de la tentative (accepté ou échoué)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; --> Utilisateur<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; --> Adresse IP<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; --> Port utilisé<br>
+            </p>
+          </li>
+
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">
+              ✅ Dashboard web interactif et moderne
+            </h4>
+
+            <p class="timeline-text">
+              • Interface développée en Flask, utilisant Bootstrap 5 pour un design épuré et responsive.<br>
+              • Pages séparées accessibles via une navbar :<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; --> Tableau des logs (recherche, pagination, tri)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; --> Statistiques globales (camembert des connexions acceptées/échouées)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; --> Top IPs et utilisateurs les plus actifs<br>
+            </p>
+          </li>
+
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">
+              ✅ Visualisation dynamique avec Chart.js
+            </h4>
+
+            <p class="timeline-text">
+              • Graphiques modernes et colorés.<br>
+              • Données automatiquement rafraîchies.<br>
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="timeline">
+        <div class="title-wrapper">
+          <div class="icon-box">
+            <ion-icon name="hardware-chip-outline"></ion-icon>
+          </div>
+
+          <h3 class="h3">➡️ Stack technique utilisée</h3>
+        </div>
+
+        <ol class="timeline-list">
+          <li class="timeline-item">
+            <h4 class="h4 timeline-item-title">
+        
+            </h4>
+
+            <p class="timeline-text">
+              <div class="tech-card-container">
+                <div class="tech-card">
+                    <img src="https://cdn.simpleicons.org/Python/C5B358" alt="Python" class="icon-tech-card">
+                    <h4>Python 3</h4>
+                    <p>Langage principal, scripts et back-end</p>
+                </div>
+                <div class="tech-card">
+                    <img src="https://cdn.simpleicons.org/flask/C5B358" alt="Flask" class="icon-tech-card">
+                    <h4>Flask</h4>
+                    <p>Framework web pour le dashboard</p>
+                </div>
+                <div class="tech-card">
+                    <img src="https://cdn.simpleicons.org/Sqlite/C5B358" alt="SQLite" class="icon-tech-card">
+                    <h4>SQLite</h4>
+                    <p>Base de données locale</p>
+                </div>
+                <div class="tech-card">
+                    <img src="https://cdn.simpleicons.org/SQLAlchemy/C5B358" alt="SQLAlchemy" class="icon-tech-card">
+                    <h4>SQLAlchemy</h4>
+                    <p>ORM pour la communication avec la BDD</p>
+                </div>
+                <div class="tech-card">
+                    <img src="https://cdn.simpleicons.org/Chart.js/C5B358" alt="Chart.js" class="icon-tech-card">
+                    <h4>Chart.js</h4>
+                    <p>Génération de graphiques dynamiques</p>
+                </div>
+                <div class="tech-card">
+                    <img src="https://cdn.simpleicons.org/Bootstrap/C5B358" alt="Bootstrap" class="icon-tech-card">
+                    <h4>Bootstrap 5</h4>
+                    <p>Design responsive et composants interactifs</p>
+                </div>
+                <div class="tech-card">
+                    <img src="https://cdn.simpleicons.org/Jinja/C5B358" alt="Jinja2" class="icon-tech-card">
+                    <h4>Jinja2</h4>
+                    <p>Templates dynamiques côté serveur</p>
+                </div>
+            </div>            
+            </p>
+          </li>
+        </ol>
+      </section>
+
+    <!--
+    - custom js link
+  -->
+    <script src="/js/script.js"></script>
+
+    <!--
+    - ionicon link
+  -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  </body>
+</html>
